@@ -249,6 +249,10 @@ const PROVIDER_REASONING_CAPABILITIES: Partial<
   Record<ProviderName, Record<string, ProviderReasoningCapability>>
 > = {
   openai: {
+    "gpt-6.3-astra": {
+      options: ["low", "medium", "high", "xhigh", "max"],
+      defaultEffort: "high",
+    },
     "gpt-6-astra": {
       options: ["low", "medium", "high", "xhigh", "max"],
       defaultEffort: "high",

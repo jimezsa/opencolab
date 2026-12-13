@@ -59,7 +59,13 @@ export interface IgniteIo {
 }
 
 const PROVIDER_MODEL_OPTIONS: Record<ProviderName, string[]> = {
-  openai: ["gpt-6-astra", "gpt-6-sol", "gpt-6-luna", "gpt-5.6-sol"],
+  openai: [
+    "gpt-6.3-astra",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna",
+    "gpt-5.6-sol",
+  ],
   anthropic: [
     "claude-fable-5-1",
     "claude-opus-5-5",

@@ -90,6 +90,14 @@ test("OpenAI setup defaults support OAuth and API key auth modes", () => {
     "max"
   ]);
   assert.equal(getProviderDefaultReasoningEffort("openai", "gpt-6-sol"), "high");
+  assert.deepEqual(getProviderReasoningEffortOptions("openai", "gpt-6.3-astra"), [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+  ]);
+  assert.equal(getProviderDefaultReasoningEffort("openai", "gpt-6.3-astra"), "high");
   assert.deepEqual(getProviderReasoningEffortOptions("openai", "gpt-6-astra"), [
     "low",
     "medium",
